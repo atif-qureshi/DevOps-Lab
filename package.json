@@ -1,0 +1,11 @@
+{
+  "name": "student-portfolio-mvc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student portfolio using a simple MVC structure",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20.6.0" }
+}
